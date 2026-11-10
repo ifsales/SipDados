@@ -1,18 +1,18 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.6.6.0",
-    "data":  "2026-11-06",
-    "titulo":  "SIP Dados 1.6.6.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.6.6.0/SIPDados_Setup_1.6.6.0.exe",
-    "arquivo":  "SIPDados_Setup_1.6.6.0.exe",
-    "sha256":  "144af01b60cdf64fda4db149f7b4515b2695c5263149541e1e3ba0a93a3b6c79",
+    "versao":  "1.6.7.0",
+    "data":  "2026-11-10",
+    "titulo":  "SIP Dados 1.6.7.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.6.7.0/SIPDados_Setup_1.6.7.0.exe",
+    "arquivo":  "SIPDados_Setup_1.6.7.0.exe",
+    "sha256":  "093072ffcc82aa49c4081b002f7e25a76531f79799b1a2b8aca8172ae5d0730f",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.6.6.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.6.6.0/SIPDados_Portable_1.6.6.0.zip",
-                     "sha256":  "82ec2bf314cd0f8de1e19071f0872a666fd53e64e21007c4071d3f410ecc6b39"
+                     "arquivo":  "SIPDados_Portable_1.6.7.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.6.7.0/SIPDados_Portable_1.6.7.0.zip",
+                     "sha256":  "f59ab8da22a04cd375264363c4b2a0ac943727ee61df7469a13210dbc591dbbd"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Backup com SIP no nome"
+                      "Restaurar backup do Firebird 2.5 direto no Firebird 5"
                   ]
 }
