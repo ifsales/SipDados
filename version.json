@@ -1,18 +1,21 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.6.7.0",
-    "data":  "2026-11-10",
-    "titulo":  "SIP Dados 1.6.7.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.6.7.0/SIPDados_Setup_1.6.7.0.exe",
-    "arquivo":  "SIPDados_Setup_1.6.7.0.exe",
-    "sha256":  "093072ffcc82aa49c4081b002f7e25a76531f79799b1a2b8aca8172ae5d0730f",
+    "versao":  "1.8.1.0",
+    "data":  "2026-11-28",
+    "titulo":  "SIP Dados 1.8.1.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.8.1.0/SIPDados_Setup_1.8.1.0.exe",
+    "arquivo":  "SIPDados_Setup_1.8.1.0.exe",
+    "sha256":  "e4474d8b367ab9b552c9bf8df0ef27925b633fe996fb1ca950a6c1ca3828ac59",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.6.7.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.6.7.0/SIPDados_Portable_1.6.7.0.zip",
-                     "sha256":  "f59ab8da22a04cd375264363c4b2a0ac943727ee61df7469a13210dbc591dbbd"
+                     "arquivo":  "SIPDados_Portable_1.8.1.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.8.1.0/SIPDados_Portable_1.8.1.0.zip",
+                     "sha256":  "e9c6dfc971e923ab5e6f4ed6858c8a346684f6afe1961d071c186414acd353da"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Restaurar backup do Firebird 2.5 direto no Firebird 5"
+                      "Caminhos das DLLs do SIP e do IBExpert não se perdem mais",
+                      "Autenticador",
+                      "Verificação em duas etapas preenchida automaticamente",
+                      "Autenticador (códigos de verificação em duas etapas)"
                   ]
 }
