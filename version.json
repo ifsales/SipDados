@@ -1,21 +1,18 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.8.1.0",
-    "data":  "2026-11-28",
-    "titulo":  "SIP Dados 1.8.1.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.8.1.0/SIPDados_Setup_1.8.1.0.exe",
-    "arquivo":  "SIPDados_Setup_1.8.1.0.exe",
-    "sha256":  "e4474d8b367ab9b552c9bf8df0ef27925b633fe996fb1ca950a6c1ca3828ac59",
+    "versao":  "1.8.2.0",
+    "data":  "2026-11-29",
+    "titulo":  "SIP Dados 1.8.2.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.8.2.0/SIPDados_Setup_1.8.2.0.exe",
+    "arquivo":  "SIPDados_Setup_1.8.2.0.exe",
+    "sha256":  "901619be014b848c5415c20af123a558fee3f19633cebc1001bf868a32be6494",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.8.1.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.8.1.0/SIPDados_Portable_1.8.1.0.zip",
-                     "sha256":  "e9c6dfc971e923ab5e6f4ed6858c8a346684f6afe1961d071c186414acd353da"
+                     "arquivo":  "SIPDados_Portable_1.8.2.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.8.2.0/SIPDados_Portable_1.8.2.0.zip",
+                     "sha256":  "72b741f4f6ebcbf3bfe96760f119c0ca4d4cd982344924fe123aefa6220bf931"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Caminhos das DLLs do SIP e do IBExpert não se perdem mais",
-                      "Autenticador",
-                      "Verificação em duas etapas preenchida automaticamente",
-                      "Autenticador (códigos de verificação em duas etapas)"
+                      "Atualizações diversas"
                   ]
 }
