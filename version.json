@@ -1,15 +1,15 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.8.2.0",
-    "data":  "2026-11-29",
-    "titulo":  "SIP Dados 1.8.2.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.8.2.0/SIPDados_Setup_1.8.2.0.exe",
-    "arquivo":  "SIPDados_Setup_1.8.2.0.exe",
-    "sha256":  "901619be014b848c5415c20af123a558fee3f19633cebc1001bf868a32be6494",
+    "versao":  "1.9.0.0",
+    "data":  "2026-12-04",
+    "titulo":  "SIP Dados 1.9.0.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.0.0/SIPDados_Setup_1.9.0.0.exe",
+    "arquivo":  "SIPDados_Setup_1.9.0.0.exe",
+    "sha256":  "5131f34740dc2b55147f9e29849eeaf43513d8019c30957f98c52c7717c017c8",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.8.2.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.8.2.0/SIPDados_Portable_1.8.2.0.zip",
-                     "sha256":  "72b741f4f6ebcbf3bfe96760f119c0ca4d4cd982344924fe123aefa6220bf931"
+                     "arquivo":  "SIPDados_Portable_1.9.0.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.0.0/SIPDados_Portable_1.9.0.0.zip",
+                     "sha256":  "d799f3a57f2f23691b5d676bc6d9f38f768907bfde8cddd6dc373c3d758e2793"
                  },
     "obrigatoria":  false,
     "descricao":  [
