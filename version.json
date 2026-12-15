@@ -1,18 +1,18 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.9.2.0",
+    "versao":  "1.9.3.0",
     "data":  "2026-12-15",
-    "titulo":  "SIP Dados 1.9.2.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.2.0/SIPDados_Setup_1.9.2.0.exe",
-    "arquivo":  "SIPDados_Setup_1.9.2.0.exe",
-    "sha256":  "9c24ab26d5c16ef3dbc52c86670e0579fe0f847349afd7f1f85df8d44666fdf2",
+    "titulo":  "SIP Dados 1.9.3.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.3.0/SIPDados_Setup_1.9.3.0.exe",
+    "arquivo":  "SIPDados_Setup_1.9.3.0.exe",
+    "sha256":  "74084f5d8580dc68592d60cfc1f87b70f9b8a2ad78aab5aaeb2e1eae242ddb77",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.9.2.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.2.0/SIPDados_Portable_1.9.2.0.zip",
-                     "sha256":  "159befd762591545bddd6aedefef8647c2eb09f24239f8d5f6b507750c177940"
+                     "arquivo":  "SIPDados_Portable_1.9.3.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.3.0/SIPDados_Portable_1.9.3.0.zip",
+                     "sha256":  "44dae6d3fd8770271549e4c9e869481c21262fa762d8fe81c1816826703e062f"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Telas em resolução baixa"
+                      "Base direto na pasta configurada"
                   ]
 }
