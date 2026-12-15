@@ -1,20 +1,18 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.9.1.0",
-    "data":  "2026-12-09",
-    "titulo":  "SIP Dados 1.9.1.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.1.0/SIPDados_Setup_1.9.1.0.exe",
-    "arquivo":  "SIPDados_Setup_1.9.1.0.exe",
-    "sha256":  "45ce91471e7705a90e238ed342e0d2a21d4a07011f888e5080cda411c280098d",
+    "versao":  "1.9.2.0",
+    "data":  "2026-12-15",
+    "titulo":  "SIP Dados 1.9.2.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.2.0/SIPDados_Setup_1.9.2.0.exe",
+    "arquivo":  "SIPDados_Setup_1.9.2.0.exe",
+    "sha256":  "9c24ab26d5c16ef3dbc52c86670e0579fe0f847349afd7f1f85df8d44666fdf2",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.9.1.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.1.0/SIPDados_Portable_1.9.1.0.zip",
-                     "sha256":  "8901a229ebabf9498ea550e9c6ac8e38609bd0bfce9b3232064616e93f682f64"
+                     "arquivo":  "SIPDados_Portable_1.9.2.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.2.0/SIPDados_Portable_1.9.2.0.zip",
+                     "sha256":  "159befd762591545bddd6aedefef8647c2eb09f24239f8d5f6b507750c177940"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Nome do backup no padrão do SIP",
-                      "SipWeb depois da conversão para Firebird 5",
-                      "Atualizações diversas"
+                      "Telas em resolução baixa"
                   ]
 }
