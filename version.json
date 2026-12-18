@@ -1,18 +1,18 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.9.3.0",
-    "data":  "2026-12-15",
-    "titulo":  "SIP Dados 1.9.3.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.3.0/SIPDados_Setup_1.9.3.0.exe",
-    "arquivo":  "SIPDados_Setup_1.9.3.0.exe",
-    "sha256":  "74084f5d8580dc68592d60cfc1f87b70f9b8a2ad78aab5aaeb2e1eae242ddb77",
+    "versao":  "1.10.0.0",
+    "data":  "2026-12-18",
+    "titulo":  "SIP Dados 1.10.0.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.10.0.0/SIPDados_Setup_1.10.0.0.exe",
+    "arquivo":  "SIPDados_Setup_1.10.0.0.exe",
+    "sha256":  "df736f14ffa1d7cf9d4ad49fec71d7907d32b7e1ed3751555eedc4aa8bc9a4b9",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.9.3.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.9.3.0/SIPDados_Portable_1.9.3.0.zip",
-                     "sha256":  "44dae6d3fd8770271549e4c9e869481c21262fa762d8fe81c1816826703e062f"
+                     "arquivo":  "SIPDados_Portable_1.10.0.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.10.0.0/SIPDados_Portable_1.10.0.0.zip",
+                     "sha256":  "de7f04f072f6793884579768c15eacae24cebeec0bc440be5db83071de1b6531"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Base direto na pasta configurada"
+                      "Reindexar banco"
                   ]
 }
