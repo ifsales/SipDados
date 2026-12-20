@@ -1,18 +1,18 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.10.0.0",
-    "data":  "2026-12-18",
-    "titulo":  "SIP Dados 1.10.0.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.10.0.0/SIPDados_Setup_1.10.0.0.exe",
-    "arquivo":  "SIPDados_Setup_1.10.0.0.exe",
-    "sha256":  "df736f14ffa1d7cf9d4ad49fec71d7907d32b7e1ed3751555eedc4aa8bc9a4b9",
+    "versao":  "1.10.1.0",
+    "data":  "2026-12-20",
+    "titulo":  "SIP Dados 1.10.1.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.10.1.0/SIPDados_Setup_1.10.1.0.exe",
+    "arquivo":  "SIPDados_Setup_1.10.1.0.exe",
+    "sha256":  "878aa04c3cd6b3039edb75265dc5e6570297921d0ecea59ef759d9e16387b76c",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.10.0.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.10.0.0/SIPDados_Portable_1.10.0.0.zip",
-                     "sha256":  "de7f04f072f6793884579768c15eacae24cebeec0bc440be5db83071de1b6531"
+                     "arquivo":  "SIPDados_Portable_1.10.1.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.10.1.0/SIPDados_Portable_1.10.1.0.zip",
+                     "sha256":  "5d1b90433f69dee2ba6581a34035970c7db92ae1f89e2d7400283f75cbe2f9ce"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Reindexar banco"
+                      "Ícone de Opções centralizado"
                   ]
 }
