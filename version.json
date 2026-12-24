@@ -1,18 +1,19 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.10.1.0",
-    "data":  "2026-12-20",
-    "titulo":  "SIP Dados 1.10.1.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.10.1.0/SIPDados_Setup_1.10.1.0.exe",
-    "arquivo":  "SIPDados_Setup_1.10.1.0.exe",
-    "sha256":  "878aa04c3cd6b3039edb75265dc5e6570297921d0ecea59ef759d9e16387b76c",
+    "versao":  "1.11.0.0",
+    "data":  "2026-12-24",
+    "titulo":  "SIP Dados 1.11.0.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.11.0.0/SIPDados_Setup_1.11.0.0.exe",
+    "arquivo":  "SIPDados_Setup_1.11.0.0.exe",
+    "sha256":  "db723402d498d86518b6ac45fa1b6408b1d58323b3b917ecae717c20e5735b5e",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.10.1.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.10.1.0/SIPDados_Portable_1.10.1.0.zip",
-                     "sha256":  "5d1b90433f69dee2ba6581a34035970c7db92ae1f89e2d7400283f75cbe2f9ce"
+                     "arquivo":  "SIPDados_Portable_1.11.0.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.11.0.0/SIPDados_Portable_1.11.0.0.zip",
+                     "sha256":  "46051cbf765b1d26ff658757429cac41812b3313535113463bffcb9b00141cac"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "Ícone de Opções centralizado"
+                      "SipWeb: portas do JBoss / WildFly",
+                      "Abrir o SipWeb e o console pelo navegador"
                   ]
 }
