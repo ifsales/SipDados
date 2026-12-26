@@ -1,18 +1,21 @@
 {
     "produto":  "SIP Dados",
-    "versao":  "1.11.1.0",
-    "data":  "2026-12-24",
-    "titulo":  "SIP Dados 1.11.1.0",
-    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.11.1.0/SIPDados_Setup_1.11.1.0.exe",
-    "arquivo":  "SIPDados_Setup_1.11.1.0.exe",
-    "sha256":  "a36955707c39b2b0edc3675c8c12acfcf9ad95285ef07ca628ee036ec9e3b879",
+    "versao":  "1.12.0.0",
+    "data":  "2026-12-26",
+    "titulo":  "SIP Dados 1.12.0.0",
+    "download":  "https://github.com/ifsales/SipDados/releases/download/v1.12.0.0/SIPDados_Setup_1.12.0.0.exe",
+    "arquivo":  "SIPDados_Setup_1.12.0.0.exe",
+    "sha256":  "012484c397d23c7b9f484eadbca091ce4152ee29f084480685820e573ba39e38",
     "portable":  {
-                     "arquivo":  "SIPDados_Portable_1.11.1.0.zip",
-                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.11.1.0/SIPDados_Portable_1.11.1.0.zip",
-                     "sha256":  "167027ed6a71ea65b33855b094049b92c0d21b63fff0021ec6b718d6e12fd785"
+                     "arquivo":  "SIPDados_Portable_1.12.0.0.zip",
+                     "download":  "https://github.com/ifsales/SipDados/releases/download/v1.12.0.0/SIPDados_Portable_1.12.0.0.zip",
+                     "sha256":  "c4182523485c0eada7db5bc66236a9ae71df50def9d410eef10c69a88bae6b4c"
                  },
     "obrigatoria":  false,
     "descricao":  [
-                      "SipWeb: endereço corrigido"
+                      "SipWeb: várias entidades na mesma pasta do WildFly",
+                      "Confirmação mostra o banco que cada servidor usa hoje",
+                      "Lista de bases: vínculo com o WildFly",
+                      "Arquivo e serviço sempre juntos"
                   ]
 }
